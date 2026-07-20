@@ -1,183 +1,95 @@
-
 <h1 align="center">Hi, I'm Ernest 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=22&duration=3000&pause=900&color=FF3B3B&center=true&vCenter=true&width=780&lines=Frontend+Developer;React+%7C+TypeScript+%7C+JavaScript;Building+clean+interfaces+for+real+workflows;Medical+software+background+%E2%86%92+Frontend+development" />
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=22&duration=3000&pause=900&color=3DDC84&center=true&vCenter=true&width=820&lines=Android+Developer+in+progress;Kotlin+%7C+Jetpack+Compose+%7C+Android+Studio;Building+practical+apps+for+real+workflows;Technical+Support+Lead+%E2%86%92+Android+Development"
+    alt="Android development focus"
+  />
 </p>
 
 <p align="center">
-  <a href="https://ernestmuzafarov.tech">
-    <img src="https://img.shields.io/badge/Portfolio-ernestmuzafarov.tech-B22234?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
   <a href="mailto:mega.ernest13@gmail.com">
-    <img src="https://img.shields.io/badge/Email-mega.ernest13%40gmail.com-181717?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-mega.ernest13%40gmail.com-181717?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://www.linkedin.com/in/ernest-muzafarov-919a323a2/">
+    <img src="https://img.shields.io/badge/LinkedIn-Ernest%20Muzafarov-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/MrSSStrange">
-    <img src="https://img.shields.io/badge/GitHub-MrSSStrange-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/ernest-muzafarov-919a323a2/">
-    <img src="https://img.shields.io/badge/LinkedIn-Ernest%20Muzafarov-3C3B6E?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-MrSSStrange-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
 
 ---
 
+## 👨🏻‍💻 About me
 
-## 👨🏻‍💻 About
+I am transitioning into **Android development**, with a current focus on **Kotlin**, **Jetpack Compose** and the fundamentals of building reliable mobile applications.
 
-I am a frontend developer with a strong technical support leadership background.
+I also lead a technical support team at **GIASOFT**, where I work with medical information systems, client workflows, integrations, technical documentation and product issues.
 
-Currently, I lead a technical support team at **GIASOFT**, where I work with medical information systems, client workflows, integrations, technical documentation, product issues and real business processes.
+That background taught me to look beyond the happy path: understand real users, investigate edge cases, communicate clearly and build solutions that work in real business processes.
 
-This experience helps me build frontend interfaces that are not just visually clean, but also practical, structured and useful for real users.
-
-I focus on **React**, **TypeScript**, **JavaScript**, dashboards, forms, filters, status management and internal tools.
-
----
-
-## 🧰 Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,git,github,vscode" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5&logoColor=E34F26" />
-  <img src="https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css&logoColor=1572B6" />
-  <img src="https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
-  <img src="https://img.shields.io/badge/TypeScript-111111?style=for-the-badge&logo=typescript&logoColor=3178C6" />
-  <img src="https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Vite-111111?style=for-the-badge&logo=vite&logoColor=646CFF" />
-  <img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=F05032" />
-</p>
+My goal is to combine this product and support experience with modern Android engineering.
 
 ---
 
-## 🌐 Personal Portfolio
+## 🤖 Android focus
 
-I also built and deployed my personal portfolio website:
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,gradle,git,github" alt="Kotlin, Android Studio, Gradle, Git and GitHub" />
+</p>
 
-🔗 https://ernestmuzafarov.tech
+<p align="center">
+  <img src="https://img.shields.io/badge/Kotlin-111111?style=for-the-badge&logo=kotlin&logoColor=7F52FF" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Android-111111?style=for-the-badge&logo=android&logoColor=3DDC84" alt="Android" />
+  <img src="https://img.shields.io/badge/Jetpack%20Compose-111111?style=for-the-badge&logo=jetpackcompose&logoColor=4285F4" alt="Jetpack Compose" />
+  <img src="https://img.shields.io/badge/Android%20Studio-111111?style=for-the-badge&logo=androidstudio&logoColor=3DDC84" alt="Android Studio" />
+  <img src="https://img.shields.io/badge/Gradle-111111?style=for-the-badge&logo=gradle&logoColor=02303A" alt="Gradle" />
+</p>
 
-The portfolio connects my frontend projects, technical background and current development direction in one place.
+### What I am learning now
 
-**Stack:** HTML, CSS, Vanilla JavaScript, GitHub Pages, Cloudflare Workers, Workers AI
+- Kotlin fundamentals and idiomatic code
+- Declarative UI with Jetpack Compose
+- State management, navigation and app lifecycle
+- Android architecture and separation of concerns
+- Working with local data and REST APIs
+- Git-based development workflow
 
-**Highlights:** responsive layout, theme switcher, terminal-style hero animation, floating AI Portfolio Assistant, Cloudflare Worker API, Workers AI integration, CORS restrictions, basic rate limiting and custom domain deployment.
+---
 
-
-## 🚀 Featured Projects
+## 🛠️ What I bring to Android
 
 <table>
   <tr>
     <td width="50%">
-      <img src="./assets/supportdesk-preview.png" width="100%" alt="Ernest SupportDesk preview" />
-      <h3>⭐ Ernest SupportDesk</h3>
+      <h3>🏥 Domain experience</h3>
       <p>
-        React TypeScript support desk app for managing client requests, ticket statuses, priorities and internal workflow.
-      </p>
-      <p>
-        <b>Stack:</b> React, TypeScript, Vite
-      </p>
-      <p>
-        <b>Highlights:</b> ticket management, priority control, search, filters, status workflow and dashboard statistics.
-      </p>
-      <p>
-        <a href="https://mrssstrange.github.io/ernest-supportdesk/">Demo</a> •
-        <a href="https://github.com/MrSSStrange/ernest-supportdesk">Code</a>
+        Hands-on understanding of medical software, client workflows,
+        integrations and business-critical processes.
       </p>
     </td>
     <td width="50%">
-      <img src="./assets/clinic-appointments-preview.png" width="100%" alt="Clinic Appointments Dashboard preview" />
-      <h3>⭐ Clinic Appointments Dashboard</h3>
+      <h3>🔎 Problem solving</h3>
       <p>
-        React TypeScript dashboard for managing clinic appointments, doctors, patients and visit statuses.
-      </p>
-      <p>
-        <b>Stack:</b> React, TypeScript, Vite, LocalStorage
-      </p>
-      <p>
-        <b>Highlights:</b> appointment creation, search, filters, status management, statistics and local data storage.
-      </p>
-      <p>
-        <a href="https://mrssstrange.github.io/clinic-appointments-dashboard/">Demo</a> •
-        <a href="https://github.com/MrSSStrange/clinic-appointments-dashboard">Code</a>
+        Experience investigating product issues, reproducing bugs,
+        finding root causes and communicating solutions.
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <img src="./assets/clinic-patients-preview.png" width="100%" alt="Clinic Patients preview" />
-      <h3>⭐ Clinic Patients</h3>
+      <h3>👥 Team leadership</h3>
       <p>
-        JavaScript patient management app with forms, validation, search, filters and dynamic DOM rendering.
-      </p>
-      <p>
-        <b>Stack:</b> HTML, CSS, JavaScript, DOM, LocalStorage
-      </p>
-      <p>
-        <b>Highlights:</b> patient cards, form validation, photo upload, filtering, sorting and browser storage.
-      </p>
-      <p>
-        <a href="https://mrssstrange.github.io/clinic-patients/">Demo</a> •
-        <a href="https://github.com/MrSSStrange/clinic-patients">Code</a>
-      </p>
-    </td>
-    <td width="50%"> <img src="./assets/portfolio-preview.png" width="100%" alt="Personal Portfolio preview" /> <h3>⭐ Personal Portfolio</h3> <p> Personal frontend portfolio website built to present my projects, technical background, GitHub profile and current frontend development direction. </p> <p> <b>Stack:</b> HTML, CSS, JavaScript, GitHub Pages </p> <p> <b>Highlights:</b> responsive layout, theme switcher, terminal-style hero animation, GitHub API integration, project cards and custom domain deployment. </p> <p> <a href="https://ernestmuzafarov.tech">Demo</a> • <a href="https://github.com/MrSSStrange/ernest-portfolio">Code</a> </p> </td>
-</table>
-
----
-
-## 📜 Certificates
-
-<p align="center">
-  <a href="./assets/udemy_certificate_english.pdf">
-    <img 
-      src="./assets/file-001.png" 
-      width="720" 
-      alt="Udemy Certificate - The Complete JavaScript Course" 
-    />
-  </a>
-</p>
-
-<p align="center">
-  <b>Udemy Certificate:</b> The Complete JavaScript Course — From Scratch to Results!
-</p>
-
-
----
-
-## 🎯 Portfolio Focus
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3>🧩 Frontend Interfaces</h3>
-      <p>
-        I build clean and practical frontend interfaces for real workflows:
-        dashboards, forms, data lists, filters, sorting and status management.
+        Technical support leadership, documentation, prioritization
+        and clear communication with users and developers.
       </p>
     </td>
     <td width="50%">
-      <h3>⚙️ Internal Tools</h3>
+      <h3>🎨 Frontend foundation</h3>
       <p>
-        I focus on tools that help teams work faster:
-        support desks, clinic dashboards, admin panels and workflow-based UI.
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>🏥 Medical Systems Domain</h3>
-      <p>
-        My technical support background helps me understand real users,
-        business processes, client requests and product problems.
-      </p>
-    </td>
-    <td width="50%">
-      <h3>🚀 Development Direction</h3>
-      <p>
-        React, TypeScript, REST API, frontend architecture and full-stack fundamentals.
+        Previous experience with JavaScript, TypeScript and React gives me
+        a strong base in UI, state and product-oriented development.
       </p>
     </td>
   </tr>
@@ -185,57 +97,54 @@ The portfolio connects my frontend projects, technical background and current de
 
 ---
 
-## 📚 Currently Learning
+## 📱 Android projects
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Advanced%20JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
-  <img src="https://img.shields.io/badge/React%20Architecture-111111?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/TypeScript-111111?style=for-the-badge&logo=typescript&logoColor=3178C6" />
-  <img src="https://img.shields.io/badge/REST%20API-111111?style=for-the-badge&logo=fastapi&logoColor=009688" />
-  <img src="https://img.shields.io/badge/Git%20Workflow-111111?style=for-the-badge&logo=git&logoColor=F05032" />
-  <img src="https://img.shields.io/badge/Full--stack%20Fundamentals-111111?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" />
-</p>
+My Android projects are currently in development. I am building the foundation carefully and will publish repositories here as they become ready to demonstrate.
 
-<table>
-  <tr>
-    <td width="33%">
-      <h3>🟨 JavaScript</h3>
-      <p>
-        Core language, DOM, async code, promises, fetch, data rendering and application logic.
-      </p>
-    </td>
-    <td width="33%">
-      <h3>⚛️ React</h3>
-      <p>
-        Components, props, state, hooks, architecture, reusable UI and project structure.
-      </p>
-    </td>
-    <td width="33%">
-      <h3>🔷 TypeScript</h3>
-      <p>
-        Types, interfaces, safer components, better project structure and cleaner code.
-      </p>
-    </td>
-  </tr>
-</table>
+This profile will be updated with project screenshots, architecture notes and technical decisions along the way.
 
 ---
 
-## 🤝 Let's Connect
+## 🌐 Previous web work
+
+Before shifting my focus to Android, I built several frontend projects around real workflows:
+
+- [Ernest SupportDesk](https://github.com/MrSSStrange/ernest-supportdesk) — support request and status workflow
+- [Clinic Appointments Dashboard](https://github.com/MrSSStrange/clinic-appointments-dashboard) — appointment management dashboard
+- [Clinic Patients](https://github.com/MrSSStrange/clinic-patients) — patient records, forms and filtering
+- [Personal Portfolio](https://ernestmuzafarov.tech) — deployed portfolio with an AI assistant
+
+These projects remain part of my development background, while **Android is now my main direction**.
+
+---
+
+## 🎯 Current goal
+
+Build a strong Android portfolio through small, complete applications that demonstrate:
+
+- clear and usable interfaces;
+- predictable state handling;
+- practical architecture;
+- persistence and API integration;
+- attention to real user workflows.
+
+---
+
+## 🤝 Let's connect
 
 <p align="center">
   <a href="mailto:mega.ernest13@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-B22234?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-Contact%20me-3DDC84?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact by email" />
   </a>
   <a href="https://www.linkedin.com/in/ernest-muzafarov-919a323a2/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-3C3B6E?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
   </a>
 </p>
 
 ---
 
 <p align="center">
-  <b>Build clean. Think product. Solve real problems.</b>
+  <b>Learn deeply. Build clearly. Improve continuously.</b>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:B22234,50:3C3B6E,100:0A66C2&height=120&section=footer&text=Code.%20Build.%20Improve.&fontSize=24&fontColor=ffffff&animation=fadeIn&fontAlignY=75" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:3DDC84,100:4285F4&height=120&section=footer&text=Kotlin.%20Compose.%20Android.&fontSize=24&fontColor=ffffff&animation=fadeIn&fontAlignY=75" alt="Kotlin, Compose, Android" />
