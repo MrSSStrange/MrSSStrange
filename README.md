@@ -109,10 +109,7 @@ This profile will be updated with project screenshots, architecture notes and te
 
 Before shifting my focus to Android, I built several frontend projects around real workflows:
 
-- [Ernest SupportDesk](https://github.com/MrSSStrange/ernest-supportdesk) — support request and status workflow
-- [Clinic Appointments Dashboard](https://github.com/MrSSStrange/clinic-appointments-dashboard) — appointment management dashboard
-- [Clinic Patients](https://github.com/MrSSStrange/clinic-patients) — patient records, forms and filtering
-- [Personal Portfolio](https://ernestmuzafarov.tech) — deployed portfolio with an AI assistant
+- [trip-cost-calculator] - https://github.com/MrSSStrange/trip-cost-calculator
 
 These projects remain part of my development background, while **Android is now my main direction**.
 
