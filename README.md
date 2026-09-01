@@ -110,6 +110,7 @@ This profile will be updated with project screenshots, architecture notes and te
 Before shifting my focus to Android, I built several frontend projects around real workflows:
 
 - [trip-cost-calculator] - https://github.com/MrSSStrange/trip-cost-calculator
+- [TaskFlow] - https://github.com/MrSSStrange/TaskFlow
 
 These projects remain part of my development background, while **Android is now my main direction**.
 
