@@ -2,20 +2,23 @@
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=22&duration=3000&pause=900&color=3DDC84&center=true&vCenter=true&width=820&lines=Android+Developer+in+progress;Kotlin+%7C+Jetpack+Compose+%7C+Android+Studio;Building+practical+apps+for+real+workflows;Technical+Support+Lead+%E2%86%92+Android+Development"
-    alt="Android development focus"
+    src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3000&pause=900&color=9FC3D4&center=true&vCenter=true&width=820&lines=Technical+Support+Lead+%E2%86%92+AI%2FML;Learning+Python+%C2%B7+Machine+Learning+%C2%B7+LLMs;Curious+about+how+models+learn"
+    alt="Technical Support Lead moving into AI/ML"
   />
 </p>
 
 <p align="center">
+  <a href="https://ernestmuzafarov.tech">
+    <img src="https://img.shields.io/badge/Portfolio-ernestmuzafarov.tech-05070A?style=for-the-badge&logo=googlechrome&logoColor=9FC3D4" alt="Portfolio" />
+  </a>
   <a href="mailto:mega.ernest13@gmail.com">
-    <img src="https://img.shields.io/badge/Email-mega.ernest13%40gmail.com-181717?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-mega.ernest13%40gmail.com-05070A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://t.me/ErnestKzn">
+    <img src="https://img.shields.io/badge/Telegram-@ErnestKzn-05070A?style=for-the-badge&logo=telegram&logoColor=26A5E4" alt="Telegram" />
   </a>
   <a href="https://www.linkedin.com/in/ernest-muzafarov-919a323a2/">
-    <img src="https://img.shields.io/badge/LinkedIn-Ernest%20Muzafarov-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/MrSSStrange">
-    <img src="https://img.shields.io/badge/GitHub-MrSSStrange-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/LinkedIn-Ernest%20Muzafarov-05070A?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
   </a>
 </p>
 
@@ -23,126 +26,77 @@
 
 ## 👨🏻‍💻 About me
 
-I am transitioning into **Android development**, with a current focus on **Kotlin**, **Jetpack Compose** and the fundamentals of building reliable mobile applications.
+Since January 2025 I have been leading technical support for an information system at **GIASOFT**: I run the support team, handle system rollouts for clients, gather requirements and turn them into tasks for developers.
 
-I also lead a technical support team at **GIASOFT**, where I work with medical information systems, client workflows, integrations, technical documentation and product issues.
-
-That background taught me to look beyond the happy path: understand real users, investigate edge cases, communicate clearly and build solutions that work in real business processes.
-
-My goal is to combine this product and support experience with modern Android engineering.
+I am now deliberately learning **Python, machine learning and LLMs** to move into AI/ML development. I am at the beginning of this path, and this profile shows where I actually am.
 
 ---
 
-## 🤖 Android focus
+## 📚 Currently learning
+
+<sub>✅ done · 🟡 in progress · ⬜ up next — updated as I progress</sub>
+
+| Python | SQL | ML fundamentals | LLMs |
+| --- | --- | --- | --- |
+| ✅ Syntax, data types, loops | ✅ SELECT, WHERE, ORDER BY | 🟡 What a model, training and data are | ✅ Prompting and model limitations |
+| 🟡 Functions, modules, files | ✅ JOINs | ⬜ Linear and logistic regression | 🟡 Using LLMs via API |
+| ⬜ OOP and error handling | 🟡 GROUP BY and aggregates | ⬜ Metrics and overfitting | ⬜ RAG over your own documents |
+| ⬜ NumPy and pandas | ⬜ Subqueries, window functions | ⬜ scikit-learn in practice | ⬜ Evaluating answer quality |
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,gradle,git,github" alt="Kotlin, Android Studio, Gradle, Git and GitHub" />
+  <img src="https://skillicons.dev/icons?i=python,js,ts,react,kotlin,git,github" alt="Python, JavaScript, TypeScript, React, Kotlin, Git, GitHub" />
 </p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Kotlin-111111?style=for-the-badge&logo=kotlin&logoColor=7F52FF" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/Android-111111?style=for-the-badge&logo=android&logoColor=3DDC84" alt="Android" />
-  <img src="https://img.shields.io/badge/Jetpack%20Compose-111111?style=for-the-badge&logo=jetpackcompose&logoColor=4285F4" alt="Jetpack Compose" />
-  <img src="https://img.shields.io/badge/Android%20Studio-111111?style=for-the-badge&logo=androidstudio&logoColor=3DDC84" alt="Android Studio" />
-  <img src="https://img.shields.io/badge/Gradle-111111?style=for-the-badge&logo=gradle&logoColor=02303A" alt="Gradle" />
-</p>
-
-### What I am learning now
-
-- Kotlin fundamentals and idiomatic code
-- Declarative UI with Jetpack Compose
-- State management, navigation and app lifecycle
-- Android architecture and separation of concerns
-- Working with local data and REST APIs
-- Git-based development workflow
 
 ---
 
-## 🛠️ What I bring to Android
+## 🛠️ What I bring
 
 <table>
   <tr>
     <td width="50%">
-      <h3>🏥 Domain experience</h3>
-      <p>
-        Hands-on understanding of medical software, client workflows,
-        integrations and business-critical processes.
-      </p>
+      <h3>🔥 Production incidents</h3>
+      <p>I investigate failures in a live system: isolate the problem, assess the impact on clients and see the fix through with developers.</p>
     </td>
     <td width="50%">
-      <h3>🔎 Problem solving</h3>
-      <p>
-        Experience investigating product issues, reproducing bugs,
-        finding root causes and communicating solutions.
-      </p>
+      <h3>🧭 From need to task</h3>
+      <p>I translate requests from clients and the business into clear technical tasks for developers.</p>
     </td>
   </tr>
   <tr>
     <td width="50%">
       <h3>👥 Team leadership</h3>
-      <p>
-        Technical support leadership, documentation, prioritization
-        and clear communication with users and developers.
-      </p>
+      <p>I lead the support team: balancing workload, setting priorities and shaping processes.</p>
     </td>
     <td width="50%">
-      <h3>🎨 Frontend foundation</h3>
-      <p>
-        Previous experience with JavaScript, TypeScript and React gives me
-        a strong base in UI, state and product-oriented development.
-      </p>
+      <h3>🔎 Understanding client workflows</h3>
+      <p>I know how clients use the system day to day and can see where it helps them and where it gets in the way.</p>
     </td>
   </tr>
 </table>
 
 ---
 
-## 📱 Android projects
+## 🧪 Projects
 
-My Android projects are currently in development. I am building the foundation carefully and will publish repositories here as they become ready to demonstrate.
+Practice projects from my learning path.
 
-This profile will be updated with project screenshots, architecture notes and technical decisions along the way.
-
----
-
-## 🌐 Previous web work
-
-Before shifting my focus to Android, I built several frontend projects around real workflows:
-
-- [trip-cost-calculator] - https://github.com/MrSSStrange/trip-cost-calculator
-- [TaskFlow] - https://github.com/MrSSStrange/TaskFlow
-
-These projects remain part of my development background, while **Android is now my main direction**.
-
----
-
-## 🎯 Current goal
-
-Build a strong Android portfolio through small, complete applications that demonstrate:
-
-- clear and usable interfaces;
-- predictable state handling;
-- practical architecture;
-- persistence and API integration;
-- attention to real user workflows.
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [**ernest-portfolio**](https://github.com/MrSSStrange/ernest-portfolio) · [live](https://ernestmuzafarov.tech) | My portfolio: a live 3D neural network, a particle avatar and in-browser demos — a neuron learning, gradient descent, LLM next-token sampling | JavaScript, three.js |
+| [**ernest-supportdesk**](https://github.com/MrSSStrange/ernest-supportdesk) · [live](https://mrssstrange.github.io/ernest-supportdesk/) | Support desk for client requests, ticket statuses and internal workflow | React, TypeScript |
+| [**clinic-appointments-dashboard**](https://github.com/MrSSStrange/clinic-appointments-dashboard) · [live](https://mrssstrange.github.io/clinic-appointments-dashboard/) | Appointments dashboard with schedules, statuses and filters | React, TypeScript |
+| [**clinic-patients**](https://github.com/MrSSStrange/clinic-patients) · [live](https://mrssstrange.github.io/clinic-patients/) | Records app with forms, validation and DOM rendering | JavaScript |
+| [**TaskFlow**](https://github.com/MrSSStrange/TaskFlow) | Task manager | Kotlin, Jetpack Compose |
+| [**trip-cost-calculator**](https://github.com/MrSSStrange/trip-cost-calculator) | Trip cost calculator | Kotlin, Jetpack Compose |
 
 ---
 
 ## 🤝 Let's connect
 
-<p align="center">
-  <a href="mailto:mega.ernest13@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20me-3DDC84?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact by email" />
-  </a>
-  <a href="https://www.linkedin.com/in/ernest-muzafarov-919a323a2/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
-  </a>
-</p>
-
----
+Open to talking about AI/ML roles and problems. Telegram is the fastest way to reach me.
 
 <p align="center">
-  <b>Learn deeply. Build clearly. Improve continuously.</b>
+  <a href="https://ernestmuzafarov.tech"><b>ernestmuzafarov.tech</b></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:3DDC84,100:4285F4&height=120&section=footer&text=Kotlin.%20Compose.%20Android.&fontSize=24&fontColor=ffffff&animation=fadeIn&fontAlignY=75" alt="Kotlin, Compose, Android" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:05070A,60:1B2A33,100:9FC3D4&height=110&section=footer" alt="" />
