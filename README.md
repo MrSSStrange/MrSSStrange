@@ -21,7 +21,13 @@ I wrote a Python tool that reads Excel price lists, assigns category IDs to serv
 
 ### [Vacancy scout](https://ernestmuzafarov.tech/#work) &nbsp; · &nbsp; RSS → Telegram
 
-I built an n8n workflow that filters an RSS feed, skips jobs it has seen and uses the DeepSeek API to extract details as JSON. In one run, **4 of 49 listings** scored high enough to reach my Telegram inbox.
+I built a daily job search workflow in **n8n** running in Docker. It reads the Habr Career RSS feed, filters by job title and skips listings it has already seen.
+
+For each remaining job, the **DeepSeek API** returns JSON with the employer’s requirements, skills I’m missing and a match score. The workflow sends listings that score 30 or higher to Telegram.
+
+**One run** &nbsp; 49 listings → 23 passed the title filter → 4 Telegram alerts
+
+I checked the extracted requirements against the original postings and reviewed the reasoning behind each score. I haven’t measured precision or recall yet.
 
 ### [Document importer](https://ernestmuzafarov.tech/#docs) &nbsp; · &nbsp; Word → JSON
 
