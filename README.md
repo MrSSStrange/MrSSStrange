@@ -9,9 +9,14 @@
 
 ## Selected projects
 
-### AI agents for support teams
+### AI Agents for Support Automation
 
-A prototype that uses AI agents to help support teams manage incoming requests. The goal is to reduce repetitive work so people can spend more time on complex cases.
+Six AI agents help technical support teams reduce repetitive work, improve service quality and spot problems early.
+
+The agents analyze incoming tickets, search the knowledge base, draft replies and monitor the quality of support conversations.
+
+**Stack** &nbsp; n8n · PostgreSQL · LLMs · REST APIs · Telegram  
+**Status** &nbsp; In development
 
 ### [Vacancy Scout](https://ernestmuzafarov.tech/#work) &nbsp; · &nbsp; RSS → Telegram
 
