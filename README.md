@@ -7,38 +7,31 @@
   <a href="mailto:mega.ernest13@gmail.com">Email</a>
 </p>
 
-I’m looking for **AI engineering and automation** roles. I’m especially interested in evaluating how accurately LLMs turn text into structured data.
+## Selected projects
 
-## My work at GIASOFT
+### AI agents for support teams
 
-Since January 2025, I’ve led technical support for **MEDMIS**, a software platform for private clinics. I help clinics roll out the software, train staff and turn integration issues into requirements for developers.
+A prototype exploring how AI agents can help people handle support requests.
 
-- **AI adoption** — I introduced AI assistants to the team and built tools to prepare print forms and JSON documents.
-- **Documentation** — I rewrote user guides for clinic staff and the support team.
+### [Vacancy Scout](https://ernestmuzafarov.tech/#work) &nbsp; · &nbsp; RSS → Telegram
+
+A daily **n8n** workflow running in Docker filters the Habr Career feed by title and skips previously seen listings. The **DeepSeek API** returns job requirements, skill gaps and a match score as JSON. Scores of 30 or higher trigger a Telegram alert.
+
+**Sample run** &nbsp; 49 listings → 23 passed the title filter → 4 Telegram alerts
+
+Manual review checked the extracted requirements and score explanations against the original postings. Precision and recall haven’t been measured yet.
 
 ### [Price list importer](https://github.com/MrSSStrange/price-list-importer) &nbsp; · &nbsp; Excel → JSON
 
-I wrote a Python tool that reads Excel price lists, assigns category IDs to services and flags ambiguous rows for review. At work, it cut processing time per file from **about two hours to 10–15 minutes**. I rebuilt it here using synthetic data.
+A Python tool assigns category IDs to services and flags ambiguous rows for review. The original version cut processing time from **about two hours to 10–15 minutes per file**. The public demo uses synthetic data.
 
 [View demo ↗](https://ernestmuzafarov.tech/#price) &nbsp; · &nbsp; [Test report · 271 services across 20 synthetic files](https://github.com/MrSSStrange/price-list-importer/blob/main/eval_report.txt)
 
 ### [Document importer](https://ernestmuzafarov.tech/#docs) &nbsp; · &nbsp; Word → JSON
 
-Recreating a Word document in the clinic software meant rebuilding it block by block. My Python tool converts the finished document into JSON the system can import directly. That cut the time per document from **40–50 minutes to about 10 minutes**.
+A Python tool converts finished Word documents into importable JSON. Skipping the manual step of rebuilding each document block by block reduced processing time from **40–50 minutes to about 10 minutes**.
 
-## Personal projects
-
-### [Vacancy scout](https://ernestmuzafarov.tech/#work) &nbsp; · &nbsp; RSS → Telegram
-
-I built a daily job search workflow in **n8n** running in Docker. It reads the Habr Career RSS feed, filters by job title and skips listings it has already seen.
-
-For each remaining job, the **DeepSeek API** returns JSON with the employer’s requirements, skills I’m missing and a match score. The workflow sends listings that score 30 or higher to Telegram.
-
-**One run** &nbsp; 49 listings → 23 passed the title filter → 4 Telegram alerts
-
-I checked the extracted requirements against the original postings and reviewed the reasoning behind each score. I haven’t measured precision or recall yet.
-
-### Web & Android
+## Web & Android
 
 - **React & TypeScript** — [SupportDesk](https://github.com/MrSSStrange/ernest-supportdesk) ([demo](https://mrssstrange.github.io/ernest-supportdesk/))
 - **JavaScript** — [Patient Registry](https://github.com/MrSSStrange/clinic-patients) ([demo](https://mrssstrange.github.io/clinic-patients/))
