@@ -11,7 +11,7 @@
 
 ### AI agents for support teams
 
-A prototype exploring how AI agents can help people handle support requests.
+A prototype that uses AI agents to help support teams manage incoming requests. The goal is to reduce repetitive work so people can spend more time on complex cases.
 
 ### [Vacancy Scout](https://ernestmuzafarov.tech/#work) &nbsp; · &nbsp; RSS → Telegram
 
